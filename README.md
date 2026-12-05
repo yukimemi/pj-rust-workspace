@@ -58,6 +58,7 @@ publish. The hook owns signing policy, credential and certificate validation,
 and target handling (for example, macOS signing and a no-op on other targets).
 The template neither creates nor rotates credentials. Tar packaging disables
 AppleDouble metadata so strict archive verification can require just the binary.
+Each archive `dist/<bin>-<target>.{zip,tar.gz}` contains exactly the bare `<bin>[.exe]`.
 
 Consumers that require signed releases must retain
 `deploy/macos/signing-cert.sha1` as their opt-in certificate pin. When that

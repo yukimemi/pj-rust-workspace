@@ -112,8 +112,8 @@ class ReleaseHooksTest < Minitest::Test
               test "${MACOS_SIGN_CERT_P12_BASE64+x}" != x
               test "${MACOS_SIGN_CERT_PASSWORD+x}" != x
               test "${FAIL_PHASE:-}" != verify-dist
-              test "$(tar xOf dist/demo-$TARGET.tar.gz demo-$TARGET)" = signed
-              test "$(tar tzf dist/demo-$TARGET.tar.gz)" = demo-$TARGET
+              test "$(tar xOf dist/demo-$TARGET.tar.gz demo)" = signed
+              test "$(tar tzf dist/demo-$TARGET.tar.gz)" = demo
             fi
           SH
         end
